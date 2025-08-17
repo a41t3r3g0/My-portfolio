@@ -1,0 +1,113 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  color: white;
+}
+
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  background-color: #1a1f25;
+  align-items: center;
+  color: #f0f0f0;
+  margin-bottom: 1%;
+}
+
+ul {
+  list-style-type: none;
+  justify-items: center;
+}
+
+.header_nav {
+  display: flex;
+  flex-direction: row;
+  gap: 1%;
+}
+
+body {
+  background-color: #2a2f36;
+}
+
+.li_nav {
+  text-decoration: none;
+  color: #f0f0f0;
+}
+
+/* .li_nav:hover {
+  font-size: 130%;
+  color: wheat;
+} */
+
+a:hover {
+  font-size: 130%;
+  color: wheat;
+}
+
+.about_my_emoji {
+  width: 40%;
+  border: 5px solid black;
+  background-color: white;
+}
+
+#about {
+  display: flex;
+  align-items: start;
+  gap: 1%;
+  margin-bottom: 5%;
+}
+
+.about_me-header {
+  text-align: center;
+  margin-bottom: 5%;
+}
+
+#projects {
+  margin-bottom: 5%;
+}
+
+.projects_description {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 2%;
+}
+
+.projects_my_emoji {
+  width: 40%;
+  background-color: white;
+  align-items: start;
+  border: 5px solid black;
+}
+
+.projects_header {
+  text-align: center;
+  margin-bottom: 5%;
+}
+
+#contact {
+  display: flex;
+  flex-direction: row;
+}
+
+.contact_emoji {
+  background-color: white;
+  border: 5px solid black;
+  width: 40%;
+}
+
+.contact_telegramm {
+  display: flex;
+  flex-direction: row;
+}
+
+.fa-paper-plane {
+  width: 3%;
+}
+
+.contact_header {
+  margin-bottom: 3%;
+  text-align: center;
+}
