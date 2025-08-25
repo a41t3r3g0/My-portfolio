@@ -6,6 +6,11 @@
   color: white;
 }
 
+.light_theme{
+  background-color: #fce5cd;
+  color: #222;
+}
+
 header {
   display: flex;
   flex-direction: row;
@@ -65,6 +70,10 @@ a:hover {
 }
 
 #projects {
+  margin-bottom: 5%;
+}
+
+#projects_subtext {
   margin-bottom: 5%;
 }
 
