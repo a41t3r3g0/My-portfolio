@@ -3,12 +3,16 @@
   margin: 0;
   padding: 0;
   width: 100%;
-  color: white;
 }
 
-.light_theme{
+body.light-theme {
   background-color: #fce5cd;
   color: #222;
+}
+
+body {
+  background-color: #2a2f36;
+  color: white;
 }
 
 header {
@@ -32,10 +36,6 @@ ul {
   gap: 1%;
 }
 
-body {
-  background-color: #2a2f36;
-}
-
 .li_nav {
   text-decoration: none;
   color: #f0f0f0;
@@ -47,6 +47,11 @@ body {
 } */
 
 a:hover {
+  font-size: 130%;
+  color: rgba(131, 131, 131, 0.836);
+}
+
+a.light-theme:hover {
   font-size: 130%;
   color: wheat;
 }
